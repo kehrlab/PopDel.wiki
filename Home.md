@@ -13,7 +13,7 @@ PopDel is designed for short read paired end data of germline WGS data of diploi
 [[03. Create profiles with popdel profile ]]    
 [[04. Call deletions with popdel call ]]    
 [[05. Output Format: A (modified) VCF]]    
-[[06. Inspect profiles with popdel view]]    
+[[06. Inspect or convert profiles with popdel view]]    
 [[07. Parallelization]]    
 [[08. Further Help]]    
 [[09. Citation]]     
